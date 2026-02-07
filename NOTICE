@@ -1,0 +1,18 @@
+NOTICE — Licensing Scope
+========================
+
+The MIT license in this repository applies ONLY to the scripts and
+documentation authored in this project:
+
+  - setup.sh
+  - run-codex-linux.sh
+  - README.md
+  - and any other original files in this repository
+
+The Codex Desktop application, its assets, the .dmg installer, and any
+files extracted from the .dmg (including but not limited to app.asar,
+app.asar.unpacked, and bundled node_modules) are proprietary software.
+This project does NOT grant any license to that software.
+
+Do not redistribute the .dmg or any extracted proprietary assets unless
+you have explicit permission from the rights holder.

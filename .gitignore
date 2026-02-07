@@ -1,0 +1,29 @@
+# Build artifacts
+.work/
+.npm-cache/
+node_modules/
+app/
+app.asar.unpacked/
+offline/
+
+# Proprietary assets — never commit
+dmg/
+
+# Logs
+*.log
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+
